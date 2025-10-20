@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .font-roboto {
+    font-family: "Roboto", "sans-serif";
+  }
+  .text-hover {
+    @apply bg-gray-800;
+  }
+}
+
+@layer base {
+  body {
+    @apply font-roboto;
+  }
+  button,
+  input,
+  img,
+  li,
+  a {
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+}

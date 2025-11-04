@@ -3,9 +3,9 @@ import { BsInstagram, BsTelegram, BsYoutube } from "react-icons/bs";
 
 const FollowUs = () => {
   return (
-    <div className="flex items-center gap-5 justify-end mt-5">
+    <div className="flex items-center gap-5 justify-center md:justify-end mt-5">
       <span>Follow Us:</span>
-      <ul className="flex items-center gap-3">
+      <ul className="flex items-center gap-3 hover:children:text-indigo-400 children:transition-colors">
         <li className="after:content-[youtube]">
           <a href="#">
             <BsYoutube />

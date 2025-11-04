@@ -5,11 +5,13 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "swiper/css/scrollbar";
-
 import App from "./App.jsx";
+import MovieContextProvider from "./context/MoviesContext.jsx";
 
 createRoot(document.getElementById("root")).render(
-  <StrictMode>
-    <App />
-  </StrictMode>
+  <MovieContextProvider>
+    <StrictMode>
+      <App />
+    </StrictMode>
+  </MovieContextProvider>
 );
